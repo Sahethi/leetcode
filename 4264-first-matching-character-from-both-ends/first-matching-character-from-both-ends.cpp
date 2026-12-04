@@ -6,12 +6,12 @@ public:
         int n = s.length();
         int minI = INT_MAX;
 
-        for(int i=0; i<n; i++){
+        for(int i=0; i<=n/2; i++){
             if(s[i] == s[n-i-1]){
-                minI = min(minI, i);
+                return i;
             }
         }
 
-        return minI == INT_MAX ? -1 : minI;
+        return -1;
     }
 };
